@@ -59,6 +59,8 @@ pack.mcmeta                    # Khai báo gói tài nguyên (pack format 34 —
 pack.png                       # Biểu tượng gói
 assets/flashback/lang/vi_vn.json   # Bản dịch tiếng Việt
 reference/en_us.json           # Bản tiếng Anh gốc của Flashback 0.39.10 (để đối chiếu)
+LICENSE                        # Văn bản giấy phép CC BY 4.0
+ATTRIBUTION.md                 # Ghi công tác giả và nguồn gốc
 scripts/validate.py            # Kiểm tra khoá, placeholder, định dạng
 scripts/build_release.py       # Đóng gói file ZIP phát hành
 ```
@@ -86,7 +88,7 @@ Script kiểm tra sẽ so sánh `vi_vn.json` với `reference/en_us.json` về s
 - **Tệp `en_us.json` gốc:** © 2024 Moulberry — CC BY 4.0, theo [LICENSE.md của Flashback](https://github.com/Moulberry/Flashback/blob/master/LICENSE.md). Các tệp ngôn ngữ của Flashback được dự án gốc cấp phép CC BY 4.0; mã nguồn mod giữ toàn bộ quyền và **không** được phân phối lại trong repository này.
 - Flashback là dự án của Moulberry. Repository này là bản dịch cộng đồng, **không liên kết chính thức** với tác giả mod.
 
-Xem chi tiết tại [LICENSE.md](LICENSE.md).
+Xem [LICENSE](LICENSE) (CC BY 4.0) và [ATTRIBUTION.md](ATTRIBUTION.md) để biết chi tiết ghi công.
 
 ## English
 

@@ -17,7 +17,8 @@ def main() -> None:
         "pack.mcmeta",
         "pack.png",
         "assets/flashback/lang/vi_vn.json",
-        "LICENSE.md",
+        "LICENSE",
+        "ATTRIBUTION.md",
     ]
 
     with zipfile.ZipFile(output, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
